@@ -1,0 +1,10 @@
+{
+  "name": "fm-projects",
+  "compatibility_date": "2026-12-04",
+  "workers_dev": true,
+  "preview_urls": true,
+  "routes": [{ "pattern": "fm.ckt.fyi", "custom_domain": true }],
+  "assets": {
+    "directory": "./dist"
+  }
+}
